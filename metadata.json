@@ -1,0 +1,6 @@
+{
+  "name": "Nuts and Bolts",
+  "description": "An original wooden workshop screw puzzle game where you unscrew overlapping planks, drop every board, and solve 24 handcrafted levels offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
